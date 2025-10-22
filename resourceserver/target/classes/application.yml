@@ -1,0 +1,21 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: resource-server
+
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          # JWK Set URI from Authorization Server
+          issuer-uri: http://localhost:9000
+          # Alternative: You can use jwk-set-uri directly
+          # jwk-set-uri: http://localhost:9000/oauth2/jwks
+
+# Logging
+logging:
+  level:
+    org.springframework.security: DEBUG
+    org.springframework.security.oauth2: DEBUG
